@@ -1,0 +1,69 @@
+:root {
+  /* Core Surfaces */
+  --bg-app: #16171e;
+  --bg-canvas: #16171e;
+  --bg-sidebar: #121319;
+  --bg-topbar: #16171e;
+  --bg-footer: #121319;
+  --bg-card: #1b1c26;
+  --bg-card-elevated: #212330;
+  --bg-input: #13141b;
+  --bg-pill: #1e202b;
+
+  /* Right Inspector Drawer (Signature Deep Midnight Indigo) */
+  --bg-drawer: #11112c;
+  --bg-drawer-surface: #161638;
+  --bg-drawer-btn: #2c2d5c;
+  --bg-drawer-btn-hover: #383a75;
+  --bg-drawer-outline: #17173a;
+  --border-drawer: #262757;
+
+  /* Borders */
+  --border-subtle: #252734;
+  --border-strong: #323548;
+
+  /* Typography */
+  --text-primary: #f3f4f6;
+  --text-secondary: #a1a7b5;
+  --text-muted: #6e7485;
+  --text-dim: #525768;
+
+  /* Semantic Risk & Graph Colors */
+  --risk-extrm: #e11d48;
+  --risk-extrm-bright: #f43f5e;
+  --risk-high: #f97316;
+  --risk-med: #eab308;
+  --risk-med-warm: #f59e0b;
+  --risk-low: #10b981;
+  --risk-low-bright: #22c55e;
+  --accent-cyan: #38bdf8;
+  --accent-indigo: #6366f1;
+
+  /* Graph Node Palette matching reference screenshot */
+  --node-focal-red: #ef4461;
+  --node-amber: #f3a833;
+  --node-olive: #a3be5d;
+  --node-coral: #f05a4f;
+  --node-tier-purple: #3b1748;
+  --node-tier-purple-border: #68257d;
+  --node-tier-slate: #262836;
+  --node-tier-slate-border: #3a3d52;
+
+  /* Dimensions */
+  --sidebar-width: 54px;
+  --topbar-height: 52px;
+  --footer-height: 36px;
+  --drawer-width: 348px;
+
+  /* Radii & Shadows */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-pill: 999px;
+  --shadow-float: 0 12px 32px rgba(0, 0, 0, 0.55);
+  --shadow-drawer: -12px 0 36px rgba(0, 0, 0, 0.5);
+
+  /* Fonts */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
